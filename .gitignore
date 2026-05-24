@@ -1,0 +1,26 @@
+# Paper PDF (copyright)
+paper.pdf
+
+# Credentials and secrets
+.env
+*.env
+*.env.*
+*password*
+*secret*
+
+# Data folders (too large / not for public release)
+outside_data/
+processed_data/
+
+# Prospectus downloads
+D:/prospectus/
+
+# IDE and tooling
+.idea/
+.vscode/
+*.pyc
+__pycache__/
+.ipynb_checkpoints/
+
+# Claude Code
+.claude/
